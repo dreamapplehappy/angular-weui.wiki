@@ -29,3 +29,28 @@
         show="vm.show_alert_dialog"
         btn-action="vm.alertDialogAction()"></weui-alert-dialog>
   ```
++ weui-confirm-dialog组件的使用方法
+  - 基本和`weui-alert-dialog`组件的使用方法一样
+  - 首先要引入这个组件
+  - 在组件的外层控制器中(**记住不是组件的控制器**)进行组件的初始化，示例代码如下：
+  ```
+  constructor() {
+    // 初始化confirm-dialog
+    this.confirm_dialog_title = 'confirm标题';
+    this.confirm_dialog_content = 'confirm内容';
+    this.confirm_dialog_left_btn_text = 'c取消';
+    this.confirm_dialog_right_btn_text = 'd确定';
+    this.show_confirm_dialog = false;
+  }
+  ```
+  - 在页面中使用：
+  ```
+  <weui-confirm-dialog
+        confirm-dialog-title="home.confirm_dialog_title"
+        confirm-dialog-content="home.confirm_dialog_content"
+        confirm-dialog-left-btn-text="home.confirm_dialog_left_btn_text"
+        confirm-dialog-right-btn-text="home.confirm_dialog_right_btn_text"
+        show="home.show_confirm_dialog"
+        left-btn-action="home.leftBtnAction()"
+        right-btn-action="home.rightBtnAction()"></weui-confirm-dialog>
+  ```
