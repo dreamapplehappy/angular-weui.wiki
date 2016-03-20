@@ -2,7 +2,9 @@
   - 首先要引入这个组件
   - 在组件的外层控制器中**(记住不是组件的控制器)**进行组件的初始化，示例代码如下：
   ```
-  constructor() {
+  const _Timeout = new WeakMap();
+  constructor($timeout) {
+    _Timeout.set(this, $timeout);
   // 初始化toast
     this.show_toast = false;
     this.toast_info = '操作成功';
