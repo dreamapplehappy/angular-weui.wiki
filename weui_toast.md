@@ -10,6 +10,20 @@
     this.show_loading_toast = false;
     this.loading_toast_info = '正在加载中...';
   }
+  // 处理toast
+  showToast() {
+    this.show_toast = true;
+    _Timeout.get(this)(() => {
+      this.show_toast = false;
+    }, 2000)
+  }
+  // 处理loading-toast
+  showLoadingToast() {
+    this.show_loading_toast = true;
+    _Timeout.get(this)(() => {
+      this.show_loading_toast = false;
+    }, 2000)
+  }
   ```
   - 在页面中使用：
   ```
