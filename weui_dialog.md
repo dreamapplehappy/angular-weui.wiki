@@ -23,11 +23,11 @@
   - 在页面中使用：
   ```
   <weui-alert-dialog
-        alert-dialog-title="vm.alert_dialog_title"
-        alert-dialog-content="vm.alert_dialog_content"
-        alert-dialog-btn-text="vm.alert_dialog_btn_text"
-        show="vm.show_alert_dialog"
-        btn-action="vm.alertDialogAction()"></weui-alert-dialog>
+        alert-dialog-title="home.alert_dialog_title"
+        alert-dialog-content="home.alert_dialog_content"
+        alert-dialog-btn-text="home.alert_dialog_btn_text"
+        show="home.show_alert_dialog"
+        btn-action="home.alertDialogAction()"></weui-alert-dialog>
   ```
 + weui-confirm-dialog组件的使用方法
   - 基本和`weui-alert-dialog`组件的使用方法一样
